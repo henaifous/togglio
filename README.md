@@ -1,8 +1,8 @@
 # Togglio Privacy Notice
 
-_Last updated: 24 November 2026. This notice applies to Togglio 2.0 and later on iPhone, iPad, Apple Watch and Mac._
+_Last updated: 27 November 2026. This notice applies to Togglio 2.0.1 and later on iPhone, iPad, Apple Watch and Mac. Togglio 2.0 does not use iCloud._
 
-**Togglio does not collect your data.** Nothing you do in the app is sent to us or to anyone else, and there is no account to create.
+**Togglio does not collect your data.** Nothing you do in the app is sent to us, and there is no account to create. If you use Togglio on more than one device, your own iCloud can carry your running timer between them (see below); we cannot see it.
 
 ## What stays on your device
 
@@ -13,9 +13,15 @@ Togglio keeps a few things on your device so that it can work:
 - **Your Screen Time rules:** the schedules and daily limits you set, and the apps you chose to block.
 - **The running timer,** so it carries on if you close the app or restart your device.
 
-This is kept in Togglio's own storage on your device, and shared only with Togglio's widgets, Live Activity and Screen Time extensions. On Apple Watch, Togglio keeps its own copy, and the running timer is passed between your iPhone and your Watch directly by Apple's system, not through a server of ours. This version does not use iCloud.
+This is kept in Togglio's own storage on your device, and shared only with Togglio's widgets, Live Activity and Screen Time extensions. On Apple Watch, Togglio keeps its own copy, and the running timer is passed between your iPhone and your Watch directly by Apple's system, not through a server of ours. Between your Mac, iPhone and iPad, the running timer can also travel through your own iCloud (below).
 
 You can delete your sessions at any time with **Delete all data** in Settings (iPhone, iPad and Mac). Deleting the app removes everything Togglio stored.
+
+## Your running timer and iCloud
+
+If you use Togglio on more than one of your Mac, iPhone and iPad, the **running timer follows you** between them through your own iCloud: when you start, pause or end a session on one, the others show it. To do that, Togglio puts the timer in your iCloud: what is running, when it started, how long it is planned for, whether it is paused, and the sessions you finished with it (when each started and ended, how long it was, and how it ended: completed, ended early or broken). Only the latest change is kept, and the next one replaces it. Your settings, Screen Time choices and anything about your apps are not sent.
+
+It is stored by Apple in your iCloud account and is shared only with your own devices signed in to it. We cannot see it, and Togglio does not connect to a server of ours to do this: Apple's iCloud carries it. You can turn this off with **Sync the timer through iCloud** in Settings, which also removes what Togglio left in iCloud, and **Delete all data** removes it too. Without an iCloud account, Togglio works fully on each device by itself. Your Apple Watch and iPhone still share the timer directly, without iCloud.
 
 ## What Togglio does not do
 
@@ -40,7 +46,7 @@ Togglio Pro is bought through the App Store. Apple processes the payment: Toggli
 
 ## Other services
 
-Togglio uses technologies from Apple: the App Store, Screen Time, notifications and Apple Watch connectivity. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The Privacy Policy and Manage Subscriptions links in the app, and Apple's terms of use, open those pages in your browser or the App Store, where their own policies apply.
+Togglio uses technologies from Apple: the App Store, Screen Time, notifications, Apple Watch connectivity and iCloud. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The Privacy Policy and Manage Subscriptions links in the app, and Apple's terms of use, open those pages in your browser or the App Store, where their own policies apply.
 
 ## Changes to this notice
 
