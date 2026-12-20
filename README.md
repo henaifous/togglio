@@ -1,8 +1,8 @@
 # Togglio Privacy Notice
 
-_Last updated: 14 December 2026. This notice applies to Togglio 2.0.1 and later on iPhone, iPad, Apple Watch and Mac. Togglio 2.0 does not use iCloud._
+_Last updated: 20 December 2026. This notice applies to Togglio 2.0.1 and later on iPhone, iPad, Apple Watch and Mac. Togglio 2.0 does not use iCloud. Togglio 2.0.3 and earlier do not use RevenueCat (see Purchases)._
 
-**Togglio does not collect your data.** Nothing you do in the app is sent to us, and there is no account to create. If you use Togglio on more than one device, your own iCloud can carry your running timer between them (see below); we cannot see it.
+**Your sessions, labels, rules and chosen apps are never sent to us,** and there is no account to create. The one thing that leaves your devices for a service we use is your Togglio purchase history, so that the app can tell whether you have Togglio Pro (see Purchases). If you use Togglio on more than one device, your own iCloud can carry your running timer between them (see below); we cannot see it.
 
 ## What stays on your device
 
@@ -28,9 +28,9 @@ It is stored by Apple in your iCloud account and is shared only with your own de
 ## What Togglio does not do
 
 - It has **no analytics, no advertising and no tracking.**
-- It contains **no code from outside companies** (no analytics, advertising or other third-party SDKs).
+- It contains **code from one outside company,** RevenueCat, used only for purchases.
 - It **does not connect to any server** run by us.
-- It **does not sell or share** anything, because it does not collect anything.
+- It **does not sell** your data, and shares nothing beyond what is described under Purchases.
 
 If you have chosen to share analytics with app developers in your device's settings, Apple may give us anonymous crash reports through App Store Connect. That is Apple's service, not something Togglio collects.
 
@@ -48,11 +48,17 @@ Togglio sends notifications from your device, for example when a session ends, o
 
 ## Purchases
 
-Togglio Pro is bought through the App Store. Apple processes the payment: Togglio never sees your payment details or your Apple Account. The app checks on your device whether you have Pro.
+Togglio Pro is bought through the App Store. Apple processes the payment: Togglio never sees your payment details or your Apple Account. To check whether you have Pro, show the plans and help with a purchase, Togglio uses [RevenueCat](https://www.revenuecat.com/privacy), a company that manages app subscriptions for us. RevenueCat receives:
+
+- your App Store purchase history for Togglio, including renewals and refunds, which Apple may also send to it directly;
+- a random identifier created for your installation, which is not your name, email or Apple Account;
+- basic technical details, such as your app and system version and your App Store country. Your country can also be worked out from your internet address.
+
+We use this to give you what you bought and to see how many plans are sold. It is not used for advertising or to follow you across other apps and websites. RevenueCat does not receive your sessions, your labels, your rules or the apps you block. To ask for this information or have it deleted, contact us through the app's support link on the App Store and include the User ID shown in Settings under **Help with your purchase** (iPhone and iPad).
 
 ## Other services
 
-Togglio uses technologies from Apple: the App Store, Screen Time, notifications, Apple Watch connectivity and iCloud. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The Privacy Policy and Manage Subscriptions links in the app, and Apple's terms of use, open those pages in your browser or the App Store, where their own policies apply.
+Togglio uses technologies from Apple: the App Store, Screen Time, notifications, Apple Watch connectivity and iCloud. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). It uses RevenueCat for purchases, as described above. The Privacy Policy and Manage Subscriptions links in the app, and Apple's terms of use, open those pages in your browser or the App Store, where their own policies apply.
 
 ## Changes to this notice
 
