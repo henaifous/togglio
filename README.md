@@ -1,6 +1,6 @@
 # Togglio Privacy Notice
 
-_Last updated: 20 December 2026. This notice applies to Togglio 2.0.1 and later on iPhone, iPad, Apple Watch and Mac. Togglio 2.0 does not use iCloud. Togglio 2.0.3 and earlier do not use RevenueCat (see Purchases)._
+_Last updated: 24 December 2026. This notice covers Togglio on iPhone, iPad, Apple Watch and Mac (2.0.1 and later), and Togglio on Android and Wear OS. Android and Wear OS are described in their own section at the end; the sections before it are about Apple devices only. Togglio 2.0 does not use iCloud. Togglio 2.0.3 and earlier do not use RevenueCat (see Purchases)._
 
 **Your sessions, labels, rules and chosen apps are never sent to us,** and there is no account to create. The one thing that leaves your devices for a service we use is your Togglio purchase history, so that the app can tell whether you have Togglio Pro (see Purchases). If you use Togglio on more than one device, your own iCloud can carry your running timer between them (see below); we cannot see it.
 
@@ -59,6 +59,33 @@ We use this to give you what you bought and to see how many plans are sold. It i
 ## Other services
 
 Togglio uses technologies from Apple: the App Store, Screen Time, notifications, Apple Watch connectivity and iCloud. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). It uses RevenueCat for purchases, as described above. The Privacy Policy and Manage Subscriptions links in the app, and Apple's terms of use, open those pages in your browser or the App Store, where their own policies apply.
+
+## Android and Wear OS
+
+Togglio for Android is free, with no purchases, no account, no ads, no analytics and no tracking. Nothing is sent to
+us: the app does not have permission to use the internet.
+
+**What it stores on your device:** your focus sessions (times, length, outcome, the optional note about how it felt and
+the label), your labels, your settings, your blocking rules and the apps you chose, the time spent in apps that have a
+daily limit, the running timer, and the latest reason you wrote when a Hardcore session asked.
+
+**Android backup:** if backup is on in your device's settings, or you move to a new phone, Android copies this data,
+except the running timer, to your own Google account or to the new phone. We cannot see it.
+
+**Watch and phone:** they share the timer, the timer settings, your daily goal and recent sessions through Google Play
+services, between your own devices only. The apps you block are not sent to the watch.
+
+**Accessibility service:** to block apps, Togglio asks you to turn on its Accessibility service, after explaining why.
+It uses it only to know which app is on screen. It does not read what is on your screen or what you type, and it
+never sends this to anyone.
+
+**Physical activity:** a Hardcore session can ask you to walk before leaving. If you allow it, steps are counted on the
+device during that task only. The count is not stored or sent.
+
+**Notifications** are created on your device.
+
+**Deleting your data:** **Delete all data** in Settings deletes your sessions. Uninstalling Togglio removes everything it
+stored on the device; a copy in your Android backup is managed in your Google account.
 
 ## Changes to this notice
 
