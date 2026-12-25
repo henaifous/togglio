@@ -13,6 +13,9 @@ npm run preview  # look at the built site
 
 `dist/` can be served from any static host, at a domain's root or in a folder.
 
+A push to `develop` that changes this folder publishes the site to GitHub Pages (`.github/workflows/website.yml`). The
+repository's Settings, Pages, Source must be set to GitHub Actions.
+
 ## Where things are
 
 | Path | What it holds |
