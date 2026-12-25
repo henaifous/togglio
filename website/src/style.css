@@ -1,0 +1,85 @@
+:root {
+  --ink: #17190f; --cream: #fbf8ec; --lime: #c6ea6a; --mint: #8fddb8;
+  --lavender: #b9c7f2; --coral: #f5ae9b; --sand: #ebd7a6; --sky: #a9d8f0; --pink: #f0bbd6; --paper: #f6f4ee;
+  --glow: linear-gradient(165deg, #ddf27c 0%, var(--lime) 42%, var(--mint) 100%);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--lime); color: var(--ink); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
+h1, h2, p, dl, dd, ul { margin: 0; }
+a { color: inherit; }
+a:hover { opacity: 0.82; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--cream); }
+
+/* The scene lies over the section colours and under the words. */
+.stage { position: fixed; top: 0; left: 0; z-index: 1; width: 100%; height: 100vh; height: 100lvh; pointer-events: none; }
+.section { height: 180vh; height: 180svh; background: var(--ground); color: var(--text, var(--ink)); }
+.section:last-of-type { height: 100vh; height: 100svh; }
+.pin { position: sticky; top: 0; z-index: 2; height: 100vh; height: 100svh; padding: 96px 6vw 116px; display: flex; align-items: center; }
+.right .pin { justify-content: flex-end; }
+.copy { width: 41vw; max-width: 760px; display: flex; flex-direction: column; gap: clamp(16px, 2vw, 30px); }
+
+h1, h2 { font-size: clamp(42px, 5.4vw + 6px, 108px); line-height: 0.94; letter-spacing: -0.042em; word-spacing: 0.05em; font-weight: 800; text-wrap: balance; }
+.copy > p { max-width: 34em; font-size: clamp(16px, 1.4vw, 26px); line-height: 1.5; text-wrap: pretty; }
+.copy > .small { font-size: 15px; font-weight: 600; }
+.small a { display: inline-block; padding: 12px 0; }
+.text-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 17px; font-weight: 700; text-underline-offset: 4px; }
+
+.button { display: inline-flex; align-items: center; justify-content: center; align-self: flex-start; min-height: 58px; padding: 0 30px; border: 0; border-radius: 30px; background: var(--ink); color: var(--cream); font: inherit; font-size: 17px; font-weight: 700; text-decoration: none; }
+.hold-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.hold { min-width: 236px; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.hold-note { max-width: 17em; font-size: 17px; font-weight: 600; line-height: 1.4; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 16px 28px; font-size: clamp(15px, 1.25vw, 20px); line-height: 1.45; }
+.facts dt { font-weight: 700; }
+.facts.devices { max-width: 520px; grid-template-columns: repeat(auto-fit, minmax(min(165px, 100%), 1fr)); gap: 18px 32px; }
+
+.rhythms { max-width: 460px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: clamp(16px, 1.3vw, 20px); font-weight: 600; }
+.rhythms li { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; }
+.rhythms b { font-weight: 700; }
+.bar { grid-column: 1 / -1; display: flex; gap: 4px; height: 12px; }
+.bar i { width: var(--w); border-radius: 6px; background: var(--ink); }
+.bar i + i { background: var(--mint); }
+
+.top { position: fixed; z-index: 3; top: 0; left: 0; right: 0; padding: 18px clamp(16px, 2.4vw, 36px); display: flex; justify-content: space-between; pointer-events: none; }
+.pill { pointer-events: auto; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 24px; background: var(--cream); color: var(--ink); font-size: 16px; font-weight: 700; text-decoration: none; }
+.pill:hover { opacity: 1; background: #fff; }
+.brand { padding: 0 18px 0 10px; font-size: 19px; font-weight: 800; letter-spacing: -0.03em; }
+
+.session { position: fixed; z-index: 3; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); transform: translateX(-50%); width: min(600px, calc(100% - 28px)); height: 64px; padding: 0 22px 0 20px; display: flex; align-items: center; gap: 18px; border-radius: 32px; background: var(--ink); color: var(--cream); box-shadow: 0 0 0 1px rgb(251 248 236 / 0.18); }
+.session[hidden] { display: none; }
+.session-clock { flex: none; width: 78px; font-size: 27px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.session-track { position: relative; flex: 1; height: 44px; }
+.ruler { position: absolute; inset: 0; padding: 10px 0; display: flex; align-items: flex-end; justify-content: space-between; }
+.ruler i { width: 2px; height: 13px; border-radius: 1px; background: var(--cream); opacity: 0.32; }
+.ruler .long { height: 24px; }
+.ruler-left i { background: var(--lime); opacity: 1; }
+.session-slider { appearance: none; -webkit-appearance: none; position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: none; cursor: ew-resize; border-radius: 12px; }
+.session-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 44px; background: transparent; }
+.session-slider::-moz-range-thumb { width: 14px; height: 44px; border: 0; background: transparent; }
+.session-slider:focus-visible { outline-color: var(--lime); box-shadow: none; }
+
+/* Tall windows: the picture above, the words below. The scene changes over at the same shape. */
+@media (max-aspect-ratio: 105/100) {
+  .pin { align-items: flex-end; padding: 72px 22px 100px; }
+  .right .pin { justify-content: flex-start; }
+  .copy { width: 100%; gap: 14px; }
+}
+/* Phones on their side */
+@media (max-height: 620px) and (min-aspect-ratio: 105/100) {
+  .pin { padding: 64px 6vw 80px; }
+  .copy { gap: 10px; }
+  h1, h2 { font-size: 32px; }
+  .copy > p, .facts, .rhythms { font-size: 14px; }
+  .rhythms { gap: 8px; }
+  .facts.devices { grid-template-columns: 1fr 1fr; gap: 8px 20px; line-height: 1.35; }
+  .session { height: 48px; bottom: 10px; }
+}
+/* Small, short phones */
+@media (max-height: 700px) and (max-aspect-ratio: 105/100) {
+  h1, h2 { font-size: 34px; }
+  .copy { gap: 10px; }
+  .copy > p, .facts, .rhythms { font-size: 14px; line-height: 1.4; }
+  .rhythms { gap: 8px; }
+  .facts.devices { grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+}
