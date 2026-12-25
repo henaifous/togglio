@@ -32,7 +32,8 @@ color: "#b9c7f2"
 ```
 
 `cover` is a picture in `public/covers/` (1200 by 800, without `.jpg`) and `color` is that picture's background, so the two
-blend. Add `dark: true` when the colour needs light text. The rest is Markdown. The newest three posts show on the homepage.
+blend. Add `dark: true` when the colour needs light text. When you change a post later, add `updated: 2027-01-31`
+so search engines see the new date. The rest is Markdown. The newest three posts show on the homepage.
 
 ## Where things are
 

@@ -63,9 +63,10 @@ ${body}
 </html>
 `;
 
+const SITE = '%VITE_SITE_URL%'; // Vite fills this in
 const article = (post, others) => page({
   title: `${post.title} | Togglio`, description: post.description, path: `blog/${post.slug}/`, root: '../../', image: `covers/${post.cover}.jpg`, type: 'article',
-  extra: `\n  <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description: post.description, datePublished: post.date, author: { '@type': 'Organization', name: 'Togglio' } }).replace(/</g, '\\u003c')}</script>`,
+  extra: `\n  <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description: post.description, image: `${SITE}/covers/${post.cover}.jpg`, url: `${SITE}/blog/${post.slug}/`, mainEntityOfPage: `${SITE}/blog/${post.slug}/`, datePublished: post.date, dateModified: post.updated ?? post.date, author: { '@type': 'Organization', name: 'Togglio', url: `${SITE}/` } }).replace(/</g, '\\u003c')}</script>`,
   body: `  <main>
     <article>
       <header class="opening${post.dark ? ' dark' : ''}" style="--ground: ${post.color}">

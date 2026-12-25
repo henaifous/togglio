@@ -20,7 +20,7 @@
 .blog .top { position: absolute; }
 .index { max-width: 1440px; margin: 0 auto; padding: clamp(120px, 12vw, 190px) 6vw clamp(72px, 9vw, 130px); }
 .lead { max-width: 34em; margin: 22px 0 clamp(40px, 5vw, 72px); font-size: clamp(18px, 1.5vw, 23px); line-height: 1.5; text-wrap: pretty; }
-.index .cards { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px 36px; }
+.index .cards { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 56px 32px; }
 
 .opening { background: var(--ground); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 4vw; padding: 84px 0 0 6vw; overflow: hidden; }
 .opening.dark { color: var(--cream); }
