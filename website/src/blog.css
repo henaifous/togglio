@@ -1,0 +1,56 @@
+/* Post cards, on the homepage and the blog */
+.cards { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px 28px; }
+.card { position: relative; display: flex; flex-direction: column; gap: 10px; }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 8px; border-radius: 28px; box-shadow: 0 0 0 1px rgb(23 25 15 / 0.08); }
+.card h2, .card h3 { font-size: clamp(22px, 1.7vw, 28px); line-height: 1.15; letter-spacing: -0.03em; word-spacing: 0; }
+.card a { text-decoration: none; }
+.card a::after { content: ''; position: absolute; inset: 0; border-radius: 28px; }
+.card:hover a { opacity: 1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.card a:focus-visible { outline: none; box-shadow: none; }
+.card a:focus-visible::after { outline: 3px solid var(--ink); outline-offset: 6px; }
+.card p { font-size: 17px; line-height: 1.5; text-wrap: pretty; }
+.card .meta { font-size: 15px; font-weight: 700; }
+
+/* The homepage's shelf, after the session */
+.reading { position: relative; z-index: 2; padding: clamp(72px, 9vw, 140px) 6vw; background: var(--paper); display: flex; flex-direction: column; gap: clamp(32px, 4vw, 60px); }
+.reading-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; }
+
+/* Blog pages */
+.blog { background: var(--paper); }
+.blog .top { position: absolute; }
+.index { max-width: 1440px; margin: 0 auto; padding: clamp(120px, 12vw, 190px) 6vw clamp(72px, 9vw, 130px); }
+.lead { max-width: 34em; margin: 22px 0 clamp(40px, 5vw, 72px); font-size: clamp(18px, 1.5vw, 23px); line-height: 1.5; text-wrap: pretty; }
+.index .cards { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px 36px; }
+
+.opening { background: var(--ground); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 4vw; padding: 84px 0 0 6vw; overflow: hidden; }
+.opening.dark { color: var(--cream); }
+.opening h1 { font-size: clamp(38px, 4.6vw, 80px); line-height: 1; }
+.opening p { margin-top: 24px; font-size: 17px; font-weight: 600; }
+.opening-words { padding: 24px 0 72px; }
+.opening img { display: block; width: 100%; height: auto; }
+
+.prose { max-width: 700px; margin: 0 auto; padding: clamp(48px, 6vw, 88px) 24px; font-size: clamp(18px, 1.35vw, 20px); line-height: 1.65; }
+.prose > * { margin: 0 0 1.1em; }
+.prose > :first-child { font-size: 1.22em; line-height: 1.5; }
+.prose h2 { margin-top: 1.7em; font-size: clamp(27px, 2.3vw, 34px); line-height: 1.12; letter-spacing: -0.03em; word-spacing: 0; }
+.prose ul, .prose ol { padding-left: 1.3em; }
+.prose li { margin-bottom: 0.45em; padding-left: 0.2em; }
+.prose strong { font-weight: 700; }
+.prose a { font-weight: 700; text-underline-offset: 3px; }
+.table { overflow-x: auto; }
+.prose table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; line-height: 1.4; }
+.prose th, .prose td { padding: 13px 16px 13px 0; border-bottom: 1px solid rgb(23 25 15 / 0.18); text-align: left; }
+.prose th { font-weight: 700; }
+
+.try { padding: clamp(56px, 7vw, 100px) 6vw; background: var(--glow); display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+.try .button { align-self: center; }
+.try p { max-width: 30em; font-size: clamp(17px, 1.4vw, 21px); line-height: 1.5; text-wrap: balance; }
+.more { max-width: 1440px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) 6vw; }
+.more h2 { margin-bottom: 36px; font-size: clamp(32px, 3vw, 48px); }
+.foot { padding: 28px 6vw 36px; border-top: 1px solid rgb(23 25 15 / 0.14); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; font-size: 16px; font-weight: 600; }
+.foot a { display: inline-block; padding: 12px 0; margin-right: 22px; }
+
+@media (max-width: 820px) {
+  .opening { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 104px 0 0; }
+  .opening-words { padding: 0 24px 8px; }
+}

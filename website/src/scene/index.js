@@ -109,9 +109,10 @@ export function mount(canvas, sections, images, hooks = {}) {
     requestAnimationFrame(frame); if (document.hidden) { prev = now; return; }
     const dt = Math.min(0.05, (now - prev) / 1000); prev = now; resize(); if (!W) return;
     const quiet = still.matches; if (!quiet) clock += dt; const t = quiet ? 0 : clock;
-    const top = scrollY, max = document.documentElement.scrollHeight - innerHeight; if (top !== shownTop) { shownTop = top; dirty = true; }
+    const top = scrollY, max = sections.at(-1).offsetTop; if (top !== shownTop) { shownTop = top; dirty = true; }
     const target = hooks.holding && hooks.holding(); const hv = clamp(target || 0); if (Math.abs(hv - hold.v) > 0.001) { hold.v = mix(hold.v, hv, quiet ? 1 : 0.35); dirty = true; }
     if (quiet && !dirty) return; dirty = false;
+    if (top > max + H * 1.2) return; // past the session, down in the blog
     pointer.x = mix(pointer.x, quiet ? 0 : pointer.tx, 0.08); pointer.y = mix(pointer.y, quiet ? 0 : pointer.ty, 0.08);
 
     // Every group sits on its own page and travels with it, exactly as the text does.
@@ -120,7 +121,7 @@ export function mount(canvas, sections, images, hooks = {}) {
 
     const nx = Math.min(cur + 1, sections.length - 1), T = nx === cur ? 0 : clamp(-st[cur].off / H), e = ease(T), a = poses[cur](st[cur].q, t), b = poses[nx](0, t), r = togg.root;
     const hop = quiet ? 0 : Math.sin(e * Math.PI);
-    r.position.set(mix(a.x, b.x, e), mix(a.y, b.y, e) + hop * 0.35, mix(a.z, b.z, e) + hop * 1.2);
+    r.position.set(mix(a.x, b.x, e), mix(a.y, b.y, e) + hop * 0.35 - (nx === cur ? st[cur].off / H * VH : 0), mix(a.z, b.z, e) + hop * 1.2);
     const s = mix(a.s, b.s, e); r.scale.set(s, s * mix(a.sy, b.sy, e), s);
     const spin = quiet || nx === cur || nx === 8 || cur === 8 ? 0 : e * Math.PI * 2 * (cur % 2 ? -1 : 1);
     const face = Math.max(0, Math.cos(mix(a.ry, b.ry, e)));

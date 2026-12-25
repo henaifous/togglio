@@ -1,9 +1,6 @@
-import '@fontsource/nunito/latin-900.css';
-import '@fontsource/plus-jakarta-sans/latin-500.css';
-import '@fontsource/plus-jakarta-sans/latin-600.css';
-import '@fontsource/plus-jakarta-sans/latin-700.css';
-import '@fontsource/plus-jakarta-sans/latin-800.css';
+import './fonts.js';
 import './style.css';
+import './blog.css';
 import ipad from './screens/ipad.jpg';
 import mac from './screens/mac.jpg';
 import phone from './screens/phone.jpg';
@@ -16,7 +13,8 @@ const HOLD = 3000;
 const session = $('.session'), clock = $('.session-clock'), left = $('.ruler-left'), slider = $('.session-slider');
 const ticks = Array.from({ length: 51 }, (_, i) => `<i${i % 10 ? '' : ' class="long"'}></i>`).join('');
 for (const ruler of document.querySelectorAll('.ruler')) ruler.innerHTML = ticks;
-const range = () => document.documentElement.scrollHeight - innerHeight;
+const done = $('#done');
+const range = () => done.offsetTop; // the session ends at its last scene; the blog comes after
 slider.value = 0;
 slider.addEventListener('input', () => scrollTo(0, slider.value / 1000 * range()));
 
@@ -27,6 +25,7 @@ function showProgress() {
   left.style.clipPath = `inset(0 0 0 ${(progress * 100).toFixed(2)}%)`;
   if (document.activeElement !== slider) slider.value = Math.round(progress * 1000);
   slider.setAttribute('aria-valuetext', `${text} left`);
+  session.classList.toggle('over', scrollY > range() + innerHeight * 0.3);
 }
 addEventListener('scroll', showProgress, { passive: true });
 addEventListener('resize', showProgress);
